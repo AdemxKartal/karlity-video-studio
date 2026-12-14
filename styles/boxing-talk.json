@@ -1,0 +1,16 @@
+{
+  "source": "../../input/CLIP.mp4",
+  "edl": "work/edl.json",
+  "words": "work/words.json",
+  "rotate": "auto",
+  "color": "auto",
+  "grade": {"contrast": 1.03, "saturation": 1.04},
+  "reframe": "face",
+  "zoom": 1.0,
+  "punch_in": 1.12,
+  "punch_every": 3,
+  "beat_every": 3.5,
+  "captions": {"style": "native", "case": "natural", "y": "auto"},
+  "audio": {"chain": "none", "lufs": -14},
+  "out": "../../output/01 hook-name.mp4"
+}

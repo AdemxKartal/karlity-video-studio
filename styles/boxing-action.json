@@ -1,0 +1,14 @@
+{
+  "source": "../../input/CLIP.mp4",
+  "edl": [[0.0, 6.0], [12.5, 19.0]],
+  "rotate": 0,
+  "color": "auto",
+  "grade": {"contrast": 1.05, "saturation": 1.05},
+  "reframe": "center",
+  "zoom": 1.0,
+  "punch_in": 1.0,
+  "captions": {"style": "off"},
+  "hook": {"text": "Round 3. Watch the counter.", "start": 0, "end": 2.5, "style": "native_hook", "y": 0.17},
+  "audio": {"chain": "none", "lufs": -14},
+  "out": "../../output/01 hook-name.mp4"
+}

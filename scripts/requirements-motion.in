@@ -1,0 +1,14 @@
+# Python modules used by the motion skills' helper scripts (cinetic, motionmaxxing).
+# They call plain `python3`, so these live in one studio venv that scripts/studio-env.sh puts on PATH.
+# Regenerate the pinned file with:
+#   uv pip compile scripts/requirements-motion.in --generate-hashes --python-version 3.12 -o scripts/requirements-motion.txt
+numpy
+scipy
+soundfile
+pyloudnorm
+opencv-python-headless
+librosa
+pillow
+fonttools
+brotli
+uharfbuzz
