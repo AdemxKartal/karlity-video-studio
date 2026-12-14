@@ -54,8 +54,9 @@ whisper.cpp-Build, Rest Downloads).
 
 ## Automatisch in künftigen Sessions
 
-Die Cloud-Umgebung „Video Studio" kann ein Setup-Skript ausführen, bevor Claude startet. Eingetragen
-wird nur der Aufruf des Skripts aus dem Repository:
+Die Cloud-Umgebung „Video Studio" führt ein Setup-Skript aus, bevor Claude startet. Eingetragen
+(seit 14.12.2026, änderbar in den Einstellungen der Umgebung) ist nur der Aufruf des Skripts aus
+dem Repository:
 
 ```bash
 if [ -f karlity-video-studio/scripts/setup.sh ]; then
@@ -65,7 +66,9 @@ fi
 
 Das Skript läuft im Ordner über dem Repository-Checkout. Es darf fehlschlagen, ohne den Start der
 Session zu verhindern. Voraussetzung: `scripts/setup.sh` liegt auf dem Branch, den die Session auscheckt.
-Ohne diesen Eintrag: zu Beginn jeder Session einmal `bash scripts/setup.sh` ausführen (steht in `CLAUDE.md`).
+Es läuft nur, wenn ein Container neu gebaut wird, nicht beim Fortsetzen einer Session. In einer
+frischen Session ist der Eintrag noch nicht erprobt: Dort einmal `bash scripts/setup.sh --check`
+ausführen. Meldet die Prüfung Lücken, `bash scripts/setup.sh` starten (steht auch in `CLAUDE.md`).
 
 ## Umgebung für Befehle
 
